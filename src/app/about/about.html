@@ -1,0 +1,26 @@
+
+<div class="container text-center">
+  <div class="row">
+    <div class="col">
+      <img src="a.jpg" alt="taylor swift">
+    </div>
+    <div class="col">
+        <p> Taylor Alison Swift (born December 13, 1989) is an American singer-songwriter. An influential figure in popular culture, she is known for her autobiographical songwriting and artistic reinventions. Swift is the highest-grossing live music artist, the wealthiest.
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Natus porro earum quasi obcaecati, nesciunt nostrum unde dicta eveniet amet quidem aspernatur officia voluptatem, doloremque quae. Reprehenderit voluptate unde numquam aspernatur.lorem ipsum dolor sit amet consectetur adipisicing elit. Natus porro earum quasi obcaecati, nesciunt nostrum unde dicta eveniet amet quidem aspernatur officia voluptatem, doloremque quae. Reprehenderit voluptate unde numquam aspernatur.
+        lorem ipsum dolor sit amet consectetur adipisicing elit. Natus porro earum quasi obcaecati, nesciunt nostrum unde dicta eveniet amet quidem aspernatur officia voluptatem, doloremque quae. Reprehenderit voluptate unde numquam aspernatur.
+        </p>
+    </div>
+  </div>
+</div>
+<div class="container text-center">
+  <div class="row">
+    @for (item of cardData; track item.id) {
+  <div class="col">
+    <app-card [data]="item"></app-card>
+    </div>
+} @empty {
+  <li>There are no items.</li>
+}
+    
+  </div>
+</div>
